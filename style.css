@@ -1,0 +1,59 @@
+body{
+    background-image: linear-gradient(to top left, #4A4A4A, #6D8196);
+    background-repeat: no-repeat;
+    height: 927px;
+}
+h1{
+    text-align: center;
+    font-family: 'Harrington';
+    font-weight: bold;
+    font-size: 90px;
+    text-shadow: 5px 5px 30px rgb(255, 255, 255);
+}
+#tools{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    position: relative;
+    top: 22px;
+    height: 30px;
+    align-items: center;
+}
+#main{
+    background-color: rgba(185, 181, 181, 0.775);
+    height: 80px;
+    border-radius: 15px;
+    width: 1300px;
+    margin-left: 300px;
+}
+#container{
+    background-color: white;
+    height: 600px;
+    margin: 25px;
+    border-radius: 10px;
+    overflow-x: scroll;
+}
+#para{
+    margin-left: 10px;
+}
+img{
+    width: 30px;
+    height: 30px;
+}
+button, input{
+    height: 40px;
+    width: 65px;
+    font-weight: 400;
+    font-size: 20px;
+    border: none;
+    border-radius: 8px;
+}
+select{
+    height: 40px;
+    width: 120px;
+    border: none;
+    border-radius: 8px;
+}
+button, input, select:hover{
+    box-shadow: 5px 5px 9px rgb(146, 145, 145);
+}

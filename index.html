@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Microsoft Word</title>
+</head>
+<body>
+    <h1>Mini Microsoft Word</h1>
+    <div id="main">
+    <div id="tools">
+    <select id="fonts">
+        <option value="Arial">Arial</option>
+        <option value="Courier New">Courier New</option>
+        <option value="Segoe Script">Segoe Script</option>
+        <option value="Lucida Calligraphy">Lucida Calligraphy</option>
+        <option value="Verdana">Verdana</option>
+        <option value="Chiller">Chiller</option>
+        <option value="Comic Sans MS">Comic Sans MS</option>
+        <option value="Ink Free">Ink Free</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Impact">Impact</option>
+        <option value="Elephant">Elephant</option>
+        <option value="Forte">Forte</option>
+        <option value="Harrington">Harrington</option>
+        <option value=" French Script MS">French Script MS</option>
+        <option value="Edwardian Script ITC">Edwardian Script ITC</option>
+        <option value="Gabriola">Gabriola</option>
+        <option value="MV Boli">MV Boli</option>
+        <option value="Lucida Sans Unicode">Lucida Sans Unicode</option>
+        <option value="Onyx">Onyx</option>
+        <option value="Broadway">Broadway</option>
+    </select>
+    <select id="fsize">
+        <option value="8">8</option>
+        <option value="9">9</option>
+        <option value="10">10</option>
+        <option value="11">11</option>
+        <option value="12">12</option>
+        <option value="14">14</option>
+        <option value="16">16</option>
+        <option value="18">18</option>
+        <option value="20">20</option>
+        <option value="22">22</option>
+        <option value="24">24</option>
+        <option value="28">28</option>
+        <option value="36">36</option>
+        <option value="48">48</option>
+        <option value="72">72</option>
+    </select>
+    <button id="increase">A<sup>+</sup></button>
+    <button id="decrease">A<sup>-</sup></button>
+    <button id="bold"><b>B</b></button>
+    <button id="italic"><i>I</i></button>
+    <button id="strike"><Strike>abc</Strike></button> 
+    <button id="underline"><u>U</u></button>
+    <img src="./icons8-text-color-48.png">
+    <input type="color" id="fcolor">
+    <img src="./icons8-fill-color-30.png">
+    <input type="color" id="bg">
+    <button id="left"><img src="./icons8-align-left-24.png"></button>
+    <button id="right"><img src="./icons8-align-right-24.png"></button>
+    <button id="center"><img src="./icons8-align-center-24.png"></button>
+    <button id="justify"><img src="./icons8-align-justify-24.png"></button>
+    <button id="clear">Clear</button>
+    </div>
+    </div>
+    <div id="container">
+        <p id="para" contenteditable="true">Type something here...</p>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
